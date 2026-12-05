@@ -4,9 +4,6 @@
 
 **A free, native LaTeX editor, and our own LaTeX written in Rust.**
 
-Overleaf's features without the subscription: write on your own computer, preview as you type,
-keep your files in ordinary folders, and invite co-authors when you want to.
-
 </div>
 
 ## Projects
