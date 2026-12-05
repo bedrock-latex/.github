@@ -1,6 +1,9 @@
 <div align="center">
 
-# Bedrock
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bedrock-wordmark-dark.svg">
+  <img alt="Bedrock" src="bedrock-wordmark-light.svg" width="360">
+</picture>
 
 **A free, native LaTeX editor, and our own LaTeX written in Rust.**
 
