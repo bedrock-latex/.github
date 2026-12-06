@@ -5,7 +5,7 @@
   <img alt="Bedrock" src="https://raw.githubusercontent.com/bedrock-latex/logo/main/bedrock-wordmark-light.svg" width="360">
 </picture>
 
-**A free, native LaTeX editor, and our own LaTeX written in Rust.**
+**A our, native LaTeX editor, and our own LaTeX written in Rust.**
 
 </div>
 
@@ -18,10 +18,3 @@
 | [**BedRock-Design**](https://github.com/bedrock-latex/BedRock-Design) | Design tokens, guidelines, brand and icons |
 | [**BedRock-Landing-Page**](https://github.com/bedrock-latex/BedRock-Landing-Page) | The website |
 
-## What makes it different
-
-- **Native, not a web page.** A Rust desktop app that opens instantly and works offline.
-- **Live preview as you type.** Tiered compiles show changes in moments, with SyncTeX in both directions.
-- **Your files stay yours.** Projects are plain folders with history, Git and ZIP import and export.
-- **Collaboration you can host.** Real-time co-editing, comments and review through an end-to-end encrypted relay.
-- **Our own LaTeX.** A from-scratch engine that checkpoints its state, so it resumes after an edit instead of starting over.
