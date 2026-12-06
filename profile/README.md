@@ -4,7 +4,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bedrock-latex/logo/main/bedrock-wordmark-dark.svg">
   <img alt="Bedrock" src="https://raw.githubusercontent.com/bedrock-latex/logo/main/bedrock-wordmark-light.svg" width="360">
 </picture>
-
+</div>
 **A our, native LaTeX editor, and our own LaTeX written in Rust.**
 
 </div>
