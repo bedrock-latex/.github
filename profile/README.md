@@ -7,7 +7,7 @@
   <br />
   <br />
 
-  <strong>Our native LaTeX editor—and our own LaTeX engine, written in Rust.</strong>
+  <strong>Our native LaTeX editor and our own LaTeX engine, written in Rust.</strong>
 </div>
 
 ## Projects
